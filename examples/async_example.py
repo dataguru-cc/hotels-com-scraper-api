@@ -1,9 +1,9 @@
 """Hotels.com scraper API: asyncio + httpx example.
 
 Runs DataGuru's Hotels.com APIs and prints the JSON they return:
-  - Hotels.com Deals: $0.02 per successful request ($20.00 per 1,000)
+  - Hotels.com Deals: $0.0125 per successful request ($12.50 per 1,000)
   - Hotels.com Search: $0.02 per successful request ($20.00 per 1,000)
-  - Hotels.com Property Details: $0.02 per successful request ($20.00 per 1,000)
+  - Hotels.com Property Details: $0.0092 per successful request ($9.20 per 1,000)
 
 Setup:
     pip install -r requirements.txt

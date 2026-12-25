@@ -2,15 +2,15 @@
 
 Scrape Hotels.com with a JSON API. This repo has working Python examples for DataGuru's Hotels.com scraper APIs: Hotels.com Deals, Hotels.com Search and Hotels.com Property Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.02 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0092 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Hotels.com APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Hotels.com Deals](#hotels-com-deals) | Scrape discounted hotel deals, member prices, ratings, and nightly rates from Hotels.com deal pages. | $0.02 | [https://dataguru.cc/apis/hotels-com-deals/](https://dataguru.cc/apis/hotels-com-deals/) |
+| [Hotels.com Deals](#hotels-com-deals) | Scrape discounted hotel deals, member prices, ratings, and nightly rates from Hotels.com deal pages. | $0.0125 | [https://dataguru.cc/apis/hotels-com-deals/](https://dataguru.cc/apis/hotels-com-deals/) |
 | [Hotels.com Search](#hotels-com-search) | Search hotels and stays on Hotels.com with nightly prices, total stay rates, ratings, and popular filters. | $0.02 | [https://dataguru.cc/apis/hotels-com-search/](https://dataguru.cc/apis/hotels-com-search/) |
-| [Hotels.com Property Details](#hotels-com-property-details) | Extract full hotel details, street address, coordinates, descriptions, languages, categorized amenities, highlights, nearby places, policies, room offers, and gallery photos from Hotels.com. | $0.02 | [https://dataguru.cc/apis/hotels-com-details/](https://dataguru.cc/apis/hotels-com-details/) |
+| [Hotels.com Property Details](#hotels-com-property-details) | Extract full hotel details, street address, coordinates, descriptions, languages, categorized amenities, highlights, nearby places, policies, room offers, and gallery photos from Hotels.com. | $0.0092 | [https://dataguru.cc/apis/hotels-com-details/](https://dataguru.cc/apis/hotels-com-details/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape discounted hotel deals, member prices, ratings, and nightly rates from Hotels.com deal pages.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/deals`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0125 per successful request ($12.50 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/hotels-com-deals/
 - Documentation: https://dataguru.cc/documentation/hotels-com-deals/
@@ -279,7 +279,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract full hotel details, street address, coordinates, descriptions, languages, categorized amenities, highlights, nearby places, policies, room offers, and gallery photos from Hotels.com.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/hotels-com/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0092 per successful request ($9.20 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/hotels-com-details/
 - Documentation: https://dataguru.cc/documentation/hotels-com-details/
